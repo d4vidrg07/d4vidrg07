@@ -8,7 +8,7 @@ Computer Engineering at ULPGC (Las Palmas de Gran Canaria). This profile is a cu
 * **Data structures and algorithms:** lists, dictionaries and linked lists, plus the algorithmic exercises of the Algorithms and Programming course.
 * **OOP:** classes, encapsulation, class attributes and properties.
 * **Data processing:** pattern matching and text manipulation with regular expressions.
-* [**Python projects**](https://github.com/d4vidrg07/Python) · [**Algorithms and Programming**](https://github.com/d4vidrg07/Algorithms-and-Programming-)
+* [**Python projects**](https://github.com/d4vidrg07/Python) · [**Algorithms and Programming**](https://github.com/d4vidrg07/Algorithms-and-Programming)
 
 ### ☕ Java
 * **Proficiency:** the same level as in Python.
