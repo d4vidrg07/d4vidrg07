@@ -1,24 +1,26 @@
 # Hi there, I'm David 👋
 
-Welcome to my development space! This profile serves as a curated library of my code, organized by language and technical complexity.
+Computer Engineering at ULPGC (Las Palmas de Gran Canaria). This profile is a curated library of my code, organized by language and technical complexity.
 
 ## 🚀 Technical Expertise
 
-### ⚙️ Low-Level Programming (MIPS Assembly)
-* **Proficiency:** Intermediate / Competent
-* **Focus:** Register management, memory optimization, and algorithmic implementation in MIPS architecture.
-* [**Explore MIPS Programs**](https://github.com/d4vidrg07/MIPS-Assembly)
-
-### 🐍 Python Development
-* **Specializations:** * **Data Structures:** Advanced handling of Lists, Dictionaries, and Linked Lists.
-    * **OOP:** Solid foundation in Object-Oriented Programming (Classes, inheritance, and methods).
-    * **Data Processing:** Pattern matching and text manipulation using Regular Expressions (Regex).
-* [**Explore Python Projects**](https://github.com/d4vidrg07/Python)
+### 🐍 Python
+* **Data structures and algorithms:** lists, dictionaries and linked lists, plus the algorithmic exercises of the Algorithms and Programming course.
+* **OOP:** classes, encapsulation, class attributes and properties.
+* **Data processing:** pattern matching and text manipulation with regular expressions.
+* [**Python projects**](https://github.com/d4vidrg07/Python) · [**Algorithms and Programming**](https://github.com/d4vidrg07/Algorithms-and-Programming-)
 
 ### ☕ Java
-* **Proficiency:** Foundational (In Progress)
-* **Focus:** Syntax fundamentals, control flow, and basic application logic as I expand my backend skills.
-* [**Explore Java Exercises**](https://github.com/d4vidrg07/Java-Basics)
+* **Proficiency:** the same level as in Python.
+* **Focus:** object-oriented programming and linked data structures (queues, doubly linked lists, registers).
+* [**Java exercises**](https://github.com/d4vidrg07/java-dsa)
+
+### ⚙️ Low-Level Programming (MIPS Assembly)
+* **Focus:** register management, memory access, stack frames, subroutines and algorithm implementation in MIPS.
+* [**MIPS programs**](https://github.com/d4vidrg07/MIPS-Assembly)
+
+### 🔌 Arduino
+* I can program Arduino boards (`.ino` sketches).
 
 ---
 
@@ -26,6 +28,7 @@ Welcome to my development space! This profile serves as a curated library of my 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Assembly](https://img.shields.io/badge/MIPS_Assembly-%232EAD33.svg?style=for-the-badge&logo=assemblyscript&logoColor=white)
+![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
 
 ---
 *“Constantly evolving my logic and exploring how code interacts with hardware.”*
