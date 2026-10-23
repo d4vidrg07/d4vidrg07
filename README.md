@@ -20,7 +20,8 @@ Computer Engineering at ULPGC (Las Palmas de Gran Canaria). This profile is a cu
 * [**MIPS programs**](https://github.com/d4vidrg07/MIPS-Assembly)
 
 ### 🔌 Arduino
-* I can program Arduino boards (`.ino` sketches).
+* Microcontroller programming on the ATmega2560: timers, interrupts, input capture and PWM, working directly with the registers.
+* [**Arduino projects**](https://github.com/d4vidrg07/Arduino)
 
 ---
 
