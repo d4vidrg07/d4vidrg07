@@ -1,35 +1,18 @@
-# Hi there, I'm David 👋
+# Hi, I'm David
 
-Computer Engineering at ULPGC (Las Palmas de Gran Canaria). This profile is a curated library of my code, organized by language and technical complexity.
+Second-year Computer Engineering student at ULPGC, in the Canary Islands. **I'm looking for an internship in cybersecurity or cloud security**, in the Netherlands, Spain or elsewhere in Europe.
 
-## 🚀 Technical Expertise
+I'm at the beginning in security, and I learn by building small tools that I can explain line by line.
 
-### 🐍 Python
-* **Data structures and algorithms:** lists, dictionaries and linked lists, plus the algorithmic exercises of the Algorithms and Programming course.
-* **OOP:** classes, encapsulation, class attributes and properties.
-* **Data processing:** pattern matching and text manipulation with regular expressions.
-* [**Python projects**](https://github.com/d4vidrg07/Python) · [**Algorithms and Programming**](https://github.com/d4vidrg07/Algorithms-and-Programming)
+**Now:** studying AWS IAM and writing a detector of attacks in SSH logs.
 
-### ☕ Java
-* **Proficiency:** the same level as in Python.
-* **Focus:** object-oriented programming and linked data structures (queues, doubly linked lists, registers).
-* [**Java exercises**](https://github.com/d4vidrg07/java-dsa)
+## Projects
 
-### ⚙️ Low-Level Programming (MIPS Assembly)
-* **Focus:** register management, memory access, stack frames, subroutines and algorithm implementation in MIPS.
-* [**MIPS programs**](https://github.com/d4vidrg07/MIPS-Assembly)
+- **iam-attack-paths**: several harmless AWS permissions can add up to full control. This Python tool finds those paths in an offline export and the smallest set of relations to cut. Developed with the help of AI; the code is not public yet. [See an example report](https://d4vidrg07.github.io/demo/iam-attack-paths.html)
+- **ssh-log-detector**: every public server receives login attempts all day. This tool will tell which ones are an attack and, above all, if one of them worked. In progress.
+- [**Algorithms and Programming**](https://github.com/d4vidrg07/Algorithms-and-Programming): when is a fast answer also the right one? Graphs, dynamic programming and branch and bound, mostly checked against brute force.
+- [**MIPS Assembly**](https://github.com/d4vidrg07/MIPS-Assembly): what a program really does with registers, memory and the stack, with every program checked in a simulator.
 
-### 🔌 Arduino
-* Microcontroller programming on the ATmega2560: timers, interrupts, input capture and PWM, working directly with the registers.
-* [**Arduino projects**](https://github.com/d4vidrg07/Arduino)
+Also: [Python](https://github.com/d4vidrg07/Python), [Java](https://github.com/d4vidrg07/java-dsa) and [a small 3D game](https://github.com/d4vidrg07/juego-verano) made with an AI assistant.
 
----
-
-## 🛠️ Toolbelt
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Assembly](https://img.shields.io/badge/MIPS_Assembly-%232EAD33.svg?style=for-the-badge&logo=assemblyscript&logoColor=white)
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-
----
-*“Constantly evolving my logic and exploring how code interacts with hardware.”*
+More at [d4vidrg07.github.io](https://d4vidrg07.github.io).
