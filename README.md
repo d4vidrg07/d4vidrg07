@@ -35,7 +35,7 @@ Every server on the internet receives login attempts all day. Which ones are a r
 
 - **I check my code.** Tests run on GitHub in these four repositories.
 - **I write down what fails.** The bugs I know about are in the READMEs, not hidden.
-- **I say when I use AI**, and what for.
+- **I've used AI since ChatGPT came out**, when I was still at school. I learned to study and build with it, and I also learned that it can be wrong and sound sure. So I test what it gives me, and I say when I use it and what for.
 
 **Learning now:** AWS IAM, Linux and network security. I'm at the beginning in security, and I learn by building.
 
