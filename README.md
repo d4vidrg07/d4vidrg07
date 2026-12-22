@@ -1,18 +1,42 @@
+<a href="https://d4vidrg07.github.io"><img src="assets/banner.svg" width="100%" alt="I look for the path an attacker would take, and I close it. A map goes from Carol, at the help desk, to Administrator, and the first step is cut."></a>
+
 # Hi, I'm David
 
-Second-year Computer Engineering student at ULPGC, in the Canary Islands. **I'm looking for an internship in cybersecurity or cloud security**, in the Netherlands, Spain or elsewhere in Europe.
+I'm a second-year Computer Engineering student at ULPGC, in the Canary Islands. **I'm looking for an internship in cybersecurity or cloud security**, in the Netherlands, Spain or elsewhere in Europe, and I'm willing to relocate.
 
-I'm at the beginning in security, and I learn by building small tools that I can explain line by line.
+**[Try the interactive map on my website](https://d4vidrg07.github.io)** and stop Carol before she becomes administrator.
 
-**Now:** studying AWS IAM and writing a detector of attacks in SSH logs.
+## Main project: iam-attack-paths
 
-## Projects
+**Who in this AWS account could become administrator?** Several harmless permissions can add up to full control. This tool reads an export of the account, finds those paths and gives the smallest set of relations to cut.
 
-- **iam-attack-paths**: several harmless AWS permissions can add up to full control. This Python tool finds those paths in an offline export and the smallest set of relations to cut. Developed with the help of AI; the code is not public yet. [See an example report](https://d4vidrg07.github.io/demo/iam-attack-paths.html)
-- **ssh-log-detector**: every public server receives login attempts all day. This tool will tell which ones are an attack and, above all, if one of them worked. In progress.
-- [**Algorithms and Programming**](https://github.com/d4vidrg07/Algorithms-and-Programming): when is a fast answer also the right one? Graphs, dynamic programming and branch and bound, mostly checked against brute force.
-- [**MIPS Assembly**](https://github.com/d4vidrg07/MIPS-Assembly): what a program really does with registers, memory and the stack, with every program checked in a simulator.
+<a href="https://d4vidrg07.github.io/demo/iam-attack-paths.html"><img src="assets/iam-attack-paths.png" width="100%" alt="Report of iam-attack-paths: a graph with the path from the user carol to Administrator, through bob and the role lambda-admin"></a>
 
-Also: [Python](https://github.com/d4vidrg07/Python), [Java](https://github.com/d4vidrg07/java-dsa) and [a small 3D game](https://github.com/d4vidrg07/juego-verano) made with an AI assistant.
+- **Security:** ten privilege escalation techniques, each one with its fix and its reference.
+- **Algorithms:** shortest paths with Dijkstra and a minimum cut, both written from scratch and compared with brute force in the tests.
+- **Safe to run:** it works offline, without credentials or dependencies. When the data is not enough, it answers "uncertain" instead of guessing.
 
-More at [d4vidrg07.github.io](https://d4vidrg07.github.io).
+Python, 87 tests, developed with the help of AI. The code is not public yet: [open the example report](https://d4vidrg07.github.io/demo/iam-attack-paths.html).
+
+## Now building: ssh-log-detector
+
+Every server on the internet receives login attempts all day. Which ones are a real attack, and did any of them work? This Python tool will detect brute force, password spraying and user enumeration in SSH logs, mapped to MITRE ATT&CK. The tests are ready. The parser and the detectors come next, and I'm writing them myself.
+
+## Code you can read today
+
+| Repository | What it shows |
+|---|---|
+| [Algorithms and Programming](https://github.com/d4vidrg07/Algorithms-and-Programming) | Algorithm exercises in Python, tested automatically. I'm adding graphs, dynamic programming and branch and bound. |
+| [MIPS Assembly](https://github.com/d4vidrg07/MIPS-Assembly) | Registers, memory and the stack, with every program checked in a simulator. |
+| [Python](https://github.com/d4vidrg07/Python) | Linked lists from scratch, classes and regular expressions. |
+| [Java](https://github.com/d4vidrg07/java-dsa) | Linked data structures and object-oriented programming. |
+
+## How I work
+
+- **I check my code.** Tests run on GitHub in these four repositories.
+- **I write down what fails.** The bugs I know about are in the READMEs, not hidden.
+- **I say when I use AI**, and what for.
+
+**Learning now:** AWS IAM, Linux and network security. I'm at the beginning in security, and I learn by building.
+
+**Would you like to talk?** [Leave me a message](https://github.com/d4vidrg07/d4vidrg07.github.io/issues/new).
