@@ -1,12 +1,14 @@
 # David Ramos
 
-Second-year Computer Engineering student at ULPGC, in Las Palmas de Gran Canaria. I want to work in cybersecurity or cloud security, and I'd like to do an internship in the Netherlands, Spain or somewhere else in Europe.
+Second-year Computer Engineering student at ULPGC, in Las Palmas de Gran Canaria. I want to work in cybersecurity or cloud security.
 
 I'm still at the beginning in security. Right now I'm learning AWS IAM, Linux and networking.
 
 ## Security projects
 
-These two are still private.
+- **[breachlings](https://github.com/d4vidrg07/breachlings)**: a terminal game with eight small cloud security incidents. You read the logs, find out what happened and fix the AWS or GitHub Actions configuration. It runs offline, in English and Spanish.
+
+These two are still private:
 
 - **iam-attack-paths**: a Python tool that reads an export of an AWS account and shows which users could end up as administrator. I made it with a lot of help from AI and I'm still studying how parts of it work. There's an [example report](https://d4vidrg07.github.io/demo/iam-attack-paths.html).
 - **ssh-log-detector**: will look for brute force and password spraying in SSH logs. Not finished. I'm writing the parser and the detectors myself.
