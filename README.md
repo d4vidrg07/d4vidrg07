@@ -9,6 +9,7 @@ I learned to study with AI. I've used it since ChatGPT came out in 2022, when I 
 ## Security projects
 
 - **[breachlings](https://github.com/d4vidrg07/breachlings)**: a terminal game with eight small cloud security incidents. You read the logs, find out what happened and fix the AWS or GitHub Actions configuration. It runs offline, in English and Spanish.
+- **[Pocket Terminal](https://github.com/d4vidrg07/pocket-terminal)**: an Android app to learn Linux and security with a simulated terminal, short missions and exercises. It works offline, in English and Spanish.
 
 These two are still private:
 
