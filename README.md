@@ -4,6 +4,8 @@ Second-year Computer Engineering student at ULPGC, in Las Palmas de Gran Canaria
 
 I'm still at the beginning in security. Right now I'm learning AWS IAM, Linux and networking.
 
+I learned to study with AI. I've used it since ChatGPT came out in 2022, when I was still in secondary school, and since then I've also worked with Gemini, DeepSeek and Claude. I've grown up with these tools and I have a lot of practice with them.
+
 ## Security projects
 
 - **[breachlings](https://github.com/d4vidrg07/breachlings)**: a terminal game with eight small cloud security incidents. You read the logs, find out what happened and fix the AWS or GitHub Actions configuration. It runs offline, in English and Spanish.
